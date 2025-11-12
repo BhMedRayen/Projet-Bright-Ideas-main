@@ -1,7 +1,7 @@
 import { User } from "../models/user.model.js";
 import { Idea } from "../models/idea.model.js";
 
-// Obtenir tous les utilisateurs
+// Obtenir  tous les utilisateurs
 export const getAllUsers = async (req, res) => {
   try {
     const users = await User.find({}).select("-password -resetPasswordToken -resetPasswordExpiresAt -verificationToken -verificationTokenExpiresAt");
